@@ -11,5 +11,4 @@ O PictuRAS passou a permitir montar um vídeo do princípio ao fim: tirar os tre
 - Integrar foi sobretudo decidir o lugar de cada ferramenta. O código do corte é curto; as regras sobre ordem, quotas e combinações é que o tornam utilizável em produção.
 - Uma mensagem única por trabalho evitou estados intermédios na união e simplificou as falhas.
 - Um teste que verifica o objetivo (não se encontra nenhum rosto) apanhou um erro que um teste da implementação deixaria passar.
-
-#preencher[Acrescentar uma lição tua, pessoal.]
+- A nível pessoal, trabalhar com IA facilitou muito e poupou muito tempo. O tempo que seria gasto a escrever código passou para os requisitos e as decisões de arquitetura.

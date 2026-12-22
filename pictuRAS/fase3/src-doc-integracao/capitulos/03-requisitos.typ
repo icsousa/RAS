@@ -6,7 +6,7 @@
 
 Os casos de uso abaixo indicam só o que muda face à origem. Fluxos comuns da base (processar, acompanhar o progresso, cancelar, descarregar) mantêm-se.
 
-== UC-F3-01 — Cortar trechos de um vídeo
+== UC-F3-01 - Cortar trechos de um vídeo
 
 *Fluxo principal.* O utilizador seleciona um vídeo e abre _Cut parts_. Põe o cursor no início do trecho e divide (tecla S), põe-no no fim e divide outra vez, e apaga a parte selecionada (Delete). A reprodução salta logo a parte apagada. Ao gravar, o corte fica no _pipeline_, o vídeo só é gerado no _Apply_.
 
@@ -21,7 +21,7 @@ Os casos de uso abaixo indicam só o que muda face à origem. Fluxos comuns da b
   ),
 )
 
-== UC-F3-02 — Juntar vídeos
+== UC-F3-02 - Juntar vídeos
 
 *Fluxo principal.* O utilizador abre _Join videos_, escolhe os vídeos e a ordem e grava. No _Apply_, cada vídeo passa pelos seus cortes e efeitos e só depois são juntos num ficheiro `joined-<primeiro>.mp4`. *Alternativo:* os vídeos que ficarem de fora são processados separadamente. *Exceção:* se um vídeo falhar, não há resultado parcial e a mensagem indica qual falhou.
 
@@ -35,7 +35,7 @@ Os casos de uso abaixo indicam só o que muda face à origem. Fluxos comuns da b
   ),
 )
 
-== UC-F3-03 — Desfocar rostos em imagens e vídeos
+== UC-F3-03 - Desfocar rostos em imagens e vídeos
 
 *Fluxo principal.* O utilizador abre _Blur faces_, escolhe o estilo (desfocar ou píxeis) e a intensidade e grava. No _Apply_, o sistema procura rostos em cada imagem e em cada fotograma e tapa-os. *Alternativo:* se não encontrar rostos num ficheiro, entrega o resultado e avisa para o verificar.
 

@@ -26,7 +26,7 @@
   ),
 )
 
-*Validação feita pelo aluno*: Construí e corri a solução completa em Docker no meu portátil, experimentei as três funcionalidades no _browser_, corri os testes automáticos do _worker_ de vídeo e fiz os cinco testes manuais TST-MAN-01 a TST-MAN-05 (capítulo 7). Passaram todos.
+*Validação feita pelo aluno*: Construí e corri a solução completa em Docker no meu portátil, experimentei as três funcionalidades no _browser_, corri os testes automáticos do _worker_ de vídeo e fiz os cinco testes manuais TST-MAN-01 a TST-MAN-05 (capítulo 7). Passaram todos. Li também as partes principais do código das três funcionalidades, com explicações da IA.
 
 == Análise crítica
 
@@ -37,4 +37,4 @@ A IA foi mais fiável onde havia uma verificação objetiva. Erros e correções
 - *Erro da base*: Ao testar vídeos rodados, descobriu-se que a base trocava as dimensões. Foi corrigido e ganhou um teste.
 - *Limite do ambiente*: Na _cloud_ não foi possível construir as imagens Docker que instalam o FFmpeg. Os serviços foram testados fora do Docker; a construção completa foi feita e confirmada no portátil do aluno.
 
-O risco principal é aceitar código que parece certo e não o saber explicar. #preencher[A tua reflexão: o que tiveste mais dificuldade em perceber e o que mudarias.]
+O risco principal é aceitar código que parece certo e não o saber explicar. O que me custou mais a perceber foi o código que reconhece os rostos.

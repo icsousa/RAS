@@ -26,7 +26,7 @@ Abrir `https://localhost:8080`, aceitar o certificado e criar uma conta. Em `sam
 *Correr os testes.* O _worker_ de vídeo precisa de Python 3.11 e de `ffmpeg`; o frontend precisa de Node 22.6 ou superior.
 
 ```sh
-# Worker de vídeo (127) — a partir da raiz do repositório
+# Worker de vídeo (127) - a partir da raiz do repositório
 cd Tools/video && python3 -m venv .venv && .venv/bin/pip install -r requirements-dev.txt
 .venv/bin/python -m pytest -q tests
 

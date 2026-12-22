@@ -26,7 +26,7 @@ O estilo da base mantém-se: o `projects` orquestra, o RabbitMQ distribui e os _
 
 == Decisões arquiteturais
 
-#tab([DA-01 — Corte e união dentro do `video_tool`],
+#tab([DA-01 - Corte e união dentro do `video_tool`],
   tabela-campos(
     [Requisitos], [REQ-F3-CUT-004, REQ-F3-CUT-007, REQ-F3-JOIN-002],
     [Contexto], [Na base, um vídeo recebe todos os efeitos numa só mensagem e é descodificado e codificado uma vez.],
@@ -36,7 +36,7 @@ O estilo da base mantém-se: o `projects` orquestra, o RabbitMQ distribui e os _
   ),
 )
 
-#tab([DA-02 — Código dos rostos partilhado, em dois _workers_],
+#tab([DA-02 - Código dos rostos partilhado, em dois _workers_],
   tabela-campos(
     [Requisitos], [REQ-F3-FACE-001, REQ-F3-FACE-005],
     [Contexto], [A ferramenta aplica-se a imagens e vídeos, que a base processa por caminhos diferentes.],
@@ -46,7 +46,7 @@ O estilo da base mantém-se: o `projects` orquestra, o RabbitMQ distribui e os _
   ),
 )
 
-#tab([DA-03 — A união como último passo e numa só mensagem],
+#tab([DA-03 - A união como último passo e numa só mensagem],
   tabela-campos(
     [Requisitos], [REQ-F3-JOIN-001, REQ-F3-JOIN-002, REQ-F3-JOIN-005, REQ-F3-PIPE-002],
     [Contexto], [O _pipeline_ da base transforma cada ficheiro noutro; a união transforma vários num.],
@@ -56,7 +56,7 @@ O estilo da base mantém-se: o `projects` orquestra, o RabbitMQ distribui e os _
   ),
 )
 
-#tab([DA-04 — Regras do _pipeline_ num só módulo],
+#tab([DA-04 - Regras do _pipeline_ num só módulo],
   tabela-campos(
     [Requisitos], [REQ-F3-CUT-005, REQ-F3-PIPE-001 a REQ-F3-PIPE-003],
     [Contexto], [A base validava só a extração de fotogramas, em cada rota.],
@@ -66,7 +66,7 @@ O estilo da base mantém-se: o `projects` orquestra, o RabbitMQ distribui e os _
   ),
 )
 
-#tab([DA-05 — Cortar por número de fotograma],
+#tab([DA-05 - Cortar por número de fotograma],
   tabela-campos(
     [Requisitos], [REQ-F3-CUT-004, REQ-F3-CUT-006],
     [Contexto], [Cortar imagem e som em instantes ligeiramente diferentes acumula desvio a cada corte.],
